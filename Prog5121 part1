@@ -1,0 +1,90 @@
+/*
+*click  nbfs:/nbhost/systemfilesystem/Temples,License,License-default.Ext  to change this license
+/*
+
+package com.mycompany.prog5121part1;
+import Java.String;
+import Java.Scanner;
+import Java.util.ArrayList;
+
+public class prog5121 part1 {
+    
+    public static void main(String[] args){
+    Scanner scanner = new scanner(System.ln);
+    ArraysList<Login>user = new ArrayList<>() //store a number of user
+    
+    while (true);{
+        // display Menu after each action
+        System.out.println("/nMain Menu");
+        System.out.println("1. Register");
+        System.out.println("2.Login");
+        System.out.println("3. Exit");
+        System.out.println("Choose an option")
+        
+        int choice = scanne.nextLine();
+        Scanner.nextLine(); //consume nextline
+        
+        switch (Choice){
+            case 1://Registration 
+            System.out.print("Enter username");
+            String scanner = system.nextLine();
+            System.out.println("Username successfully captured ");
+            //validate username 
+            boolean validUsernamer = username.contain("_")^&& username.length()<=5;
+            System.out.println("username must contain at least one underscore(_)and be no longer than 5 characters long.");
+            break;
+        }
+            System.out.print("Enter password");
+            String scanner = system.nextLine();
+            System.out.println("Password successfully captured");
+            //validate password 
+            boolean validPassword = password.length()>8 && password.matches(".*(A-Z)*.")&&  password.matches(".*\d.*")&&  password.matches(".*/<>[]!@#$%&,':;?!\''*.");
+            if (!password){
+                System.out.println("Password must be at least 8 characters long, contains letter, number and one special characters");
+                break;
+            }
+            System.out.print("Enter a SA phone number (e.g. +27611111111):");//number must start with +27
+            String scanner = system.nextLine ();
+            System.out.println("Cellphone Number is successfully Captured");
+            //validate phone number
+            String regex = "\\+27[6-8](8)\\";
+            if(!phoneNumber.matches(regex)){
+                System.out.println("invalid phone number format! use +278********");
+                break;
+            }
+            //check if user already exist
+            boolean userExist = user.stream().anymatch(u->u.get.Username() .equals(username));
+            if(userExist) {
+                System.out.println("Username already exist, please choose another user");
+                break;
+            }
+            //add another user
+            user.add(new Login(username, password, phone number));
+            System.out.println("User registered successfully");
+            //welcome the user and transition to Login
+            System.out.println("Welcome"+ username +! you can now Login");
+            System.out.println("Redirecting you to Login page.......\n");
+            
+            //Immediately prompt the user to login
+            promptLogin = (scanner, user);
+            break;
+            
+            case 2:  // Login
+            if(user.isEmpty()) {
+                System.out.println("no users are registerd yet, please register first");
+                break;
+            }
+            //prompt the user to login
+            promptLogin = (scanner,user);
+            break;
+            
+            case 3: //Exit
+            System.out.println("Goodbye");
+            Scanner.close();
+            return;
+            
+            default:
+                  System.out.println("invalid option, please choose. please choose 1.2 or 3");
+    }
+    }
+}
